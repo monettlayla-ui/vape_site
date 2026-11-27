@@ -5,9 +5,9 @@ export const siteConfig = {
   description:
     "Pedigree European Giant Maine Coons, based in Brisbane, Queensland.",
   email: "gentlemaincoon@gmail.com",
-  phone: "(347) 829-7678",
-  phoneTel: "+13478297678",
-  whatsappNumber: "13478297678",
+  phone: "+61 420 128 313",
+  phoneTel: "+61420128313",
+  whatsappNumber: "61420128313",
   siteUrl:
     process.env.NEXT_PUBLIC_SITE_URL ?? "https://www.gentlemainecoon.com",
   locationCity: "Brisbane",
