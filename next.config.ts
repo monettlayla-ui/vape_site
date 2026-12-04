@@ -12,6 +12,25 @@ const nextConfig: NextConfig = {
       },
     },
   },
+  async redirects() {
+    return [
+      {
+        source: "/studs",
+        destination: "/our-coons/studs",
+        permanent: true,
+      },
+      {
+        source: "/queens",
+        destination: "/our-coons/queens",
+        permanent: true,
+      },
+      {
+        source: "/graduates",
+        destination: "/our-coons/graduates",
+        permanent: true,
+      },
+    ];
+  },
 };
 
 export default nextConfig;
